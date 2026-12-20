@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harsha Seethagari portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for a data science graduate student looking for a Summer 2027 internship. It lists projects, work experience, skills and education, with links to GitHub, LinkedIn and a published PyPI package. White page with a deep blue header band and a small drawing of a coarse versus fine climate grid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#070f26);--ink:light-dark(#0b1020,#eef1f8);--mute:light-dark(#4a5268,#a9b3cc);--em:light-dark(#0b1f4b,#8fb0ff);--hb:#0b1f4b;--ac:#e0115f;--pk:light-dark(#e6ecfa,#16264d);--line:light-dark(#dde2ec,#22304f);--card:light-dark(#f7f9fd,#0d1833)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{display:flex;gap:6px 22px;flex-wrap:wrap;align-items:center;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{margin-right:auto;font-weight:800}
+nav a{text-decoration:none;color:var(--mute);padding:10px 0}
+nav a:hover{color:var(--ink)}
+.hero{background:var(--hb);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:800}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.1;margin:0 0 22px;font-weight:800}
+h3{font-size:19px;margin:0 0 4px;line-height:1.25}
+.lede{font-size:clamp(17px,1.6vw,20px);max-width:36em;margin:0 0 20px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:6px;background:#fff;color:#0b1f4b;text-decoration:none;font-weight:600}
+.links a.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.fig{background:#070f26;border-radius:10px;padding:16px}
+.fig svg{display:block;width:100%;height:auto}
+.fig p{margin:10px 0 0;font-size:14px;color:#c9d4ee}
+.note{background:var(--pk)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.p .k{font-size:14px;color:var(--mute)}
+.p p{margin:0}
+.p .t{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.t span{font-size:13px;padding:3px 9px;border-radius:99px;background:var(--pk)}
+.p .go{font-weight:600;color:var(--em)}
+.jobs{display:grid;gap:0}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 28px;padding:20px 0;border-top:1px solid var(--line)}
+.job .when{color:var(--mute);font-size:15px}
+.job ul{margin:6px 0 0;padding-left:18px}
+.job li{margin:4px 0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.skills div{border-top:3px solid var(--ac);padding-top:10px}
+.skills p{margin:4px 0 0;color:var(--mute)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.edu p{margin:2px 0;color:var(--mute)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:760px){.hero .in,.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><b>Harsha Seethagari</b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
+
+<header class="hero band"><div class="in">
+  <div>
+    <h1>Harshavardhan Reddy Seethagari</h1>
+    <p class="lede">MS Data Science student at San Jose State University (graduating Dec 2027). I build data pipelines, ML models and small LLM tools, and I'm looking for a Summer 2027 internship in data science or AI engineering.</p>
+    <div class="links">
+      <a href="https://github.com/harshavardhanreddyseethagari-sjsu2103">GitHub</a>
+      <a href="https://www.linkedin.com/in/harshas7281">LinkedIn</a>
+      <a class="ghost" href="mailto:harshavardhanreddy.seethagari@sjsu.edu">harshavardhanreddy.seethagari@sjsu.edu</a>
+    </div>
+  </div>
+  <div class="fig">
+    <svg id="grid" viewBox="0 0 400 210" role="img" aria-label="The same area drawn as a coarse 200 km climate grid and a finer 31 km grid"></svg>
+    <p>What my research is about: understanding how fire weather risk across the US is represented by climate models, how much the choice of climate model shapes that picture, and how it may change in the decades ahead, at a finer grid (31 km) than coarse climate models (200 km). Illustration only, not real data.</p>
+  </div>
+</div></header>
+
+<section class="band" id="projects"><div class="in">
+  <h2>Projects</h2>
+  <div class="grid" id="plist"></div>
+</div></section>
+
+<section class="band" id="experience" style="padding-top:0"><div class="in">
+  <h2>Experience</h2>
+  <div class="jobs" id="jlist"></div>
+</div></section>
+
+<section class="band note" id="skills"><div class="in" style="display:block">
+  <h2>Skills</h2>
+  <div class="skills" id="slist"></div>
+</div></section>
+
+<section class="band" id="education"><div class="in">
+  <h2>Education</h2>
+  <div class="edu">
+    <div><h3>San Jose State University</h3><p>MS, Data Science</p><p>Aug 2025 to Dec 2027 (expected) · San Jose, CA</p></div>
+    <div><h3>B V Raju Institute of Technology</h3><p>Bachelor's, Computer Science and Engineering</p><p>Graduated Jul 2025 · CGPA 8.5/10 · Narsapur, Telangana</p></div>
+    <div><h3>IBM Data Science</h3><p>Certificate on Coursera, completed Sep 2024</p><p><a href="https://www.coursera.org/account/accomplishments/professional-cert/YY8DVHBKK28P">View on Coursera</a></p></div>
+    <div><h3>Adobe Certified Professional</h3><p>Customer Journey Analytics Business Practitioner, 2026</p><p><a href="https://certification.adobe.com/credential/verify/7751dc1b-a328-11f1-bdd6-42010a400002">Verify on Adobe</a></p></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="in">
+  <span>Harshavardhan Reddy Seethagari · San Jose, CA</span>
+  <span>Open to Summer 2027 internships</span>
+</div></footer>
+
+<script>
+{
+const esc=s=>s;
+const P=[
+ {n:"vram-check",k:"Python CLI · published on PyPI",d:"Statically estimates how much GPU memory (VRAM) a PyTorch model will need before you start training, so you can tell whether a job fits on a GPU without running it. Packaged with pyproject.toml, wheel builds and versioned releases.",t:["Python","PyTorch","Packaging"],l:[["PyPI","https://pypi.org/project/vram-check/"],["Source","https://github.com/harshavardhanreddyseethagari-sjsu2103/vram-check"]]},
+ {n:"MiniSlurm",k:"Side project",d:"A simulated ML job scheduler with GPU slot allocation, priority queuing, preemption and checkpoint recovery, inspired by the PBS scheduler I use on NCAR's Derecho cluster. A live WebSocket dashboard shows GPU occupancy and job state.",t:["Python","WebSockets","asyncio","Scheduling"]},
+ {n:"RAG pipeline",k:"Side project",d:"An end-to-end LLM pipeline: document chunking, embeddings, retrieval and grounded answer generation, with prompt work to control output quality. I compared several LLM and retrieval configurations and handled API rate limits, response parsing and failure recovery.",t:["LLM APIs","RAG","Prompt engineering"]},
+ {n:"DDoS Detection Pipeline",k:"Course project",d:"An ELT pipeline over 400K+ network-flow records, with features built in SQL. I compared Logistic Regression, Random Forest and XGBoost, with class-imbalance handling since attack traffic is rare.",t:["SQL","scikit-learn","XGBoost"]},
+ {n:"PIDValidator",k:"Hexagon AB internship · team lead",d:"Led a team of four building an LLM tool that uses GPT-4 and Gemini with retrieval to find patterns in industrial P&ID (piping and instrumentation) diagrams. I designed and tested the Flask back end that moves data between retrieval, transformation and output.",t:["GPT-4","Gemini","Flask","RAG"]},
+ {n:"Cloudathon 2026 at SJSU",k:"Hackathon",d:"Completed 14 hands-on AWS infrastructure challenges in 4 hours with a 3-person team, across Lambda, EventBridge, RDS (MySQL), S3, least-privilege IAM policies and VPC networking.",t:["AWS"]}
+];
+document.getElementById('plist').innerHTML=P.map(p=>`<article class="p"><span class="k">${p.k}</span><h3>${p.n}</h3><p>${p.d}</p>${p.l?`<p>${p.l.map(([a,h])=>`<a class="go" href="${h}">${a}</a>`).join(' · ')}</p>`:''}<div class="t">${p.t.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+
+const J=[
+ ["Graduate Research Assistant","San Jose State University","Mar 2026 to now",["Built Python ELT pipelines on NCAR's Derecho HPC cluster that ingest about 500 GB of NetCDF climate data (46 years, 10 Earth System Models including CMIP6 and ERA5), with schema normalization, missing-data handling and checks for silent failures.","Using ML models (XGBoost, CatBoost, LSTM and stacking) as tools to understand fire weather risk across CONUS at 31 km instead of 200 km: where CMIP6 climate models agree with reanalysis data, where they show blind spots, and how fire danger may shift under future climate scenarios.","Wrote data validation scripts that catch quality problems before they reach the models, and document methods and results with two faculty mentors."]],
+ ["Software Development Intern","Deque Software","Nov 2024 to Jul 2025",["Built Python automation that collects, validates and processes structured data through internal REST APIs (with retry/backoff and structured logging), replacing about 12 hours a week of manual work.","Traced pipeline failures to SQL transformation logic and API response parsing, and documented the fixes. Worked in an Agile team.","Wrote and ran regression and smoke tests on the Deque University platform."]],
+ ["Research Project Intern, Team Lead","Hexagon AB","Apr 2024 to Jul 2024",["Led the 4-person PIDValidator team (see Projects) and owned the Flask back end and handoff documentation."]],
+ ["Data Science Intern","AI Variant","Aug 2023 to Feb 2024",["Scraped and cleaned 10,000+ product reviews with Selenium and BeautifulSoup, then applied TF-IDF, SVM and transformer fine-tuning to the text.","Built a recommendation system using collaborative and content-based filtering and presented the findings to stakeholders."]]
+];
+document.getElementById('jlist').innerHTML=J.map(([r,c,w,b])=>`<div class="job"><div><h3>${c}</h3><div class="when">${w}</div></div><div><strong>${r}</strong><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+
+const S=[
+ ["Languages and databases","Python, SQL (PostgreSQL, MySQL, SQLite), JavaScript, Bash, C++, Java. Some R."],
+ ["ML and data","PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face Transformers, pandas, NumPy, SciPy, statsmodels, Matplotlib"],
+ ["LLMs","OpenAI, Gemini and Claude APIs, LangChain, LangGraph, prompt engineering, RAG, embeddings"],
+ ["Pipelines and back end","ELT/ETL, Pydantic validation, SQLAlchemy, Airflow, Prefect, FastAPI, Flask, HPC job scheduling (PBS)"],
+ ["Cloud and tools","AWS (Lambda, RDS, S3, EventBridge, IAM, EC2), Docker, GitHub Actions, Git, Linux. Basic GCP."]
+];
+document.getElementById('slist').innerHTML=S.map(([h,t])=>`<div><h3>${h}</h3><p>${t}</p></div>`).join('');
+
+/* illustration: coarse vs fine grid over the same area */
+const g=document.getElementById('grid'),ns='http://www.w3.org/2000/svg';
+const pal=['#3b4fd8','#4fc1c6','#f7e463','#f39a3a','#e8452c'];
+const risk=(x,y)=>{const v=0.5+0.35*Math.sin(x*5.1+1.3)*Math.cos(y*4.2-0.4)+0.25*Math.sin((x+y)*9.7);return Math.max(0,Math.min(4,Math.floor(v*5)))};
+const draw=(ox,n,label)=>{const s=180/n;
+ for(let i=0;i<n;i++)for(let j=0;j<n;j++){const r=document.createElementNS(ns,'rect');
+  r.setAttribute('x',ox+i*s);r.setAttribute('y',j*s);r.setAttribute('width',s-0.6);r.setAttribute('height',s-0.6);
+  r.setAttribute('fill',pal[risk((i+.5)/n,(j+.5)/n)]);g.appendChild(r)}
+ const t=document.createElementNS(ns,'text');t.setAttribute('x',ox);t.setAttribute('y',202);t.setAttribute('fill','#eef1f8');t.setAttribute('font-size','14');t.setAttribute('font-family','Schibsted Grotesk,sans-serif');t.textContent=label;g.appendChild(t)};
+draw(0,4,'200 km cells');draw(220,24,'31 km cells');
+}
+</script>
+</body>
+</html>
